@@ -1,4 +1,4 @@
-# WingerFoods - Full-Stack Food Delivery App
+# MealMigo - Full-Stack Food Delivery App
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![React](https://img.shields.io/badge/React-17.0.2-blue?logo=react&logoColor=white)](https://reactjs.org/)
@@ -8,7 +8,7 @@
 [![Stripe](https://img.shields.io/badge/Stripe-Payment-blue?logo=stripe&logoColor=white)](https://stripe.com/)
 [![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://wingerfoods-frontend.onrender.com/)
 
-WingerFoods is a full-stack e-commerce food delivery application built with the **MERN stack** (MongoDB, Express, React, Node.js) and integrated with **Stripe** for payments. Users can browse food items, add to cart, place orders, and admins can manage products via a protected panel.
+MealMigo is a full-stack e-commerce food delivery application built with the **MERN stack** (MongoDB, Express, React, Node.js) and integrated with **Stripe** for payments. Users can browse food items, add to cart, place orders, and admins can manage products via a protected panel.
 
 ---
 
@@ -53,8 +53,8 @@ WingerFoods is a full-stack e-commerce food delivery application built with the 
 
 1. **Clone the repository:**
     ```bash
-    git clone https://github.com/Mudassar123khan/WingerFoods
-    cd WingerFoods
+    git clone https://github.com/Faizan-a-coder/MealMigo
+    cd MealMigo
     ```
 2.  **Set up the Backend:**
     ```sh
@@ -120,10 +120,6 @@ WingerFoods is a full-stack e-commerce food delivery application built with the 
 * `POST /api/order/place`: Creates a new order and proceeds to Stripe checkout.
 * `POST /api/order/verify`: Verifies a Stripe payment.
 * `POST /api/order/userorders`: (Protected) Gets all orders for the logged-in user.
-
- # Live Demo
-
-Check out the deployed website here: https://wingerfoods-frontend.onrender.com
 
 # License
 
